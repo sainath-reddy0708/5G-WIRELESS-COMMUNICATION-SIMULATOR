@@ -1,0 +1,20 @@
+========================================
+  5G WIRELESS COMMUNICATION SIMULATOR
+========================================
+
+Frequency              : 3.5 GHz
+Distance               : 500.0 m
+Transmit Power         : 30.0 dBm
+Bandwidth              : 100.0 MHz
+Modulation              : QPSK
+
+------------- SIMULATION RESULTS -------------
+
+Path Loss              : 97.30 dB
+Received Power         : -67.30 dBm
+Noise Power            : -87.00 dBm
+Signal-to-Noise Ratio  : 19.70 dB
+Channel Capacity       : 655.87 Mbps
+Bit Error Rate         : 9.039e-43
+
+========================================
