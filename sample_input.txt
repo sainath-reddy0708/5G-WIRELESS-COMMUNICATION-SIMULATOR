@@ -1,0 +1,8 @@
+# 5G Wireless Communication Simulator Input
+
+frequency_ghz=3.5
+distance_m=500
+transmit_power_dbm=30
+bandwidth_mhz=100
+noise_figure_db=7
+modulation=QPSK
